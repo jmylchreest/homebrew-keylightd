@@ -4,47 +4,47 @@
 class Keylightd < Formula
   desc "Daemon and CLI tool for managing HTTP-based Key Lights, including Elgato models"
   homepage "https://github.com/jmylchreest/keylightd"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_darwin_amd64.tar.gz"
-      sha256 "22bf1ca1b66cca944a89305906cce9b054561a200fe85ad71934bd804cae2ffe"
+      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_darwin_amd64.tar.gz"
+      sha256 "6ddf1f70275cbf903ceed7875910eacfee39ad0f6d4c3b7bf7937eaba017e24c"
 
       resource "sbom" do
-        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_darwin_amd64_sbom.spdx.json"
-        sha256 "fcf174d6946090ac4b327e45ddad24a0c14e4fb6652a6b5d90f5206a31960ff2"
+        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_darwin_amd64_sbom.spdx.json"
+        sha256 "9e184638f778c4038deeda07bd607687b9460ce197c53ecb6f211c17946dc2a0"
       end
     end
     on_arm do
-      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_darwin_arm64.tar.gz"
-      sha256 "41da12925252a92179368bc1ff5eb67b338033e50aace1df3655759a079e2f35"
+      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_darwin_arm64.tar.gz"
+      sha256 "a2d15a8c3646c8eb5df0da468ab1c30d0648b1c7c215e4321937f1bed7825d6e"
 
       resource "sbom" do
-        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_darwin_arm64_sbom.spdx.json"
-        sha256 "7044e5fcea0222f470643d8aae00da0413a05d2b48747fa99c30786c76131ad5"
+        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_darwin_arm64_sbom.spdx.json"
+        sha256 "3b0365dcc4e338e828c5255777a36e2d85f12fa2efdc8138ebb9fd9a95f6eb28"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_linux_amd64.tar.gz"
-      sha256 "d40fdc18217cfc69cea3a915245bb02592a15d5b60708aec47c31cc53c581754"
+      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_linux_amd64.tar.gz"
+      sha256 "3316373b63d9040dcacffcb2547435efc4a2961bca2ae134d5dfae0e42dc8a44"
 
       resource "sbom" do
-        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_linux_amd64_sbom.spdx.json"
-        sha256 "9c96614ce6df0ddee07e3ecde6ac911a19f03718b648a42232c424c167d886ac"
+        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_linux_amd64_sbom.spdx.json"
+        sha256 "d9bae5e72ec1fc4d0d29f1e8125a9f212c3a20456253551cf04eca24e210a185"
       end
     end
     on_arm do
-      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_linux_arm64.tar.gz"
-      sha256 "0271ed28ace038d7e1df49df36c7c57f15234508e5ec5df7cb0eb977140d70e8"
+      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_linux_arm64.tar.gz"
+      sha256 "f214443f3a306c79d4059398be316221b3aed8dfdee0f2d0c894086aa67c697f"
 
       resource "sbom" do
-        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd_0.2.1_linux_arm64_sbom.spdx.json"
-        sha256 "8b25cb5cdb8515b07381f2ce351418db4441c197a655f40d7794f0142222cac1"
+        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd_0.2.2_linux_arm64_sbom.spdx.json"
+        sha256 "4c0d62d1db7598f7a62d65235416604656062989bbecae78064152f3a2aef1df"
       end
     end
   end

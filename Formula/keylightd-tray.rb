@@ -4,36 +4,36 @@
 class KeylightdTray < Formula
   desc "System tray application for controlling Key Lights via keylightd"
   homepage "https://github.com/jmylchreest/keylightd"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
-    url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd-tray_0.2.1_darwin_universal.tar.gz"
-    sha256 "efe49d0a063d8f6a9d9b33e5b0918f3fa99d21cfb78934f86857f613d4787ad9"
+    url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd-tray_0.2.2_darwin_universal.tar.gz"
+    sha256 "8c6105dc25bc58b10b1692caa943ac12caa936a908c11f359e309f3f1ddb7d57"
 
     resource "sbom" do
-      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd-tray_0.2.1_darwin_universal_sbom.spdx.json"
-      sha256 "21922d2fca3fc5a357b698fa4224b114cf3d5f6781c370a3639c8a534f3ad431"
+      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd-tray_0.2.2_darwin_universal_sbom.spdx.json"
+      sha256 "d825f0e807b620381ee0796cdbf01f63f0e834a5248c939dae34b27245e52497"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd-tray_0.2.1_linux_amd64.tar.gz"
-      sha256 "ecf14571587166143e1b9db77828e75b0db08e9272b83e0c06a0fe3a9ab40be5"
+      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd-tray_0.2.2_linux_amd64.tar.gz"
+      sha256 "45a8abb4436a4f028b236aa65b887cf46954a31ce95309ca8c7e747f914eaa45"
 
       resource "sbom" do
-        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd-tray_0.2.1_linux_amd64_sbom.spdx.json"
-        sha256 "3aaf944f0aa7a18a3d390725e1f874e53773b42a3b052222c9249193c1bc60cc"
+        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd-tray_0.2.2_linux_amd64_sbom.spdx.json"
+        sha256 "e9b0b34dddf4f0a691eced5d11267393ba5ee6919cec78f671f5659e89982db3"
       end
     end
     on_arm do
-      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd-tray_0.2.1_linux_arm64.tar.gz"
-      sha256 "8c56b9557cb260939eb15e5013039759c6616660299c6e717d3fc9a604d2842e"
+      url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd-tray_0.2.2_linux_arm64.tar.gz"
+      sha256 "1406ef49250cbaff67997f473b36b2667a74d3d51dcf38acac854685dd9fc236"
 
       resource "sbom" do
-        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.1/keylightd-tray_0.2.1_linux_arm64_sbom.spdx.json"
-        sha256 "872d24061546b425f8b9f8070613ddd866a390e6dcbbce60f797cdcaa529c8e1"
+        url "https://github.com/jmylchreest/keylightd/releases/download/v0.2.2/keylightd-tray_0.2.2_linux_arm64_sbom.spdx.json"
+        sha256 "b5d290a1f3dfd0bb3ace246c760a39059161f6fdf5c4cb0e5622ce30d1337736"
       end
     end
   end
